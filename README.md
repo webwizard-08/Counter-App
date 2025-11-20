@@ -1,5 +1,5 @@
 Counter App (HTML + Tailwind + JavaScript)
-A simple and responsive counter application built using HTML, TailwindCSS, and JavaScript. Users can increase, decrease, and reset the counter value.
+A simple and responsive counter application built using HTML, TailwindCSS, and JavaScript. Users can increase, decrease,and reset the counter value.
 
 Features
 Increment & Decrement counter
